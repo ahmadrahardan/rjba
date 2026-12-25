@@ -9,7 +9,7 @@ import snowflake from "../../../assets/snow.png";
 import { ArrowRightIcon } from "../components/Icons";
 
 const heroImageModules = import.meta.glob<string>(
-  "../../../assets/hero/*.png",
+  "../../../assets/hero/*.webp",
   {
     eager: true,
     query: "?url",
