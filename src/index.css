@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-crimson: "Crimson Pro Variable", Georgia, serif;
+  --font-jost: "Jost Variable", sans-serif;
+  --font-sans: "Jost Variable", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Jost Variable", sans-serif;
+  background-color: #f8fbff;
+  color: #142943;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+select {
+  cursor: pointer;
+}
