@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 
-import backgroundEs from "../../../assets/ice_bg.png";
-import backgroundPhone from "../../../assets/ice_phone.png";
-import backgroundTablet from "../../../assets/tablet_bg.png";
+import backgroundEs from "../../../assets/ice_bg.webp";
+import backgroundPhone from "../../../assets/ice_phone.webp";
+import backgroundTablet from "../../../assets/tablet_bg.webp";
 import halal from "../../../assets/halal.svg";
 import snowflake from "../../../assets/snow.png";
 
